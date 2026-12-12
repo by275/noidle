@@ -10,7 +10,7 @@ Run it inside a `screen` session or another terminal multiplexer if you want it 
 
 ```asciidoc
 2026/03/17 12:00:00 INFO  : noidle 0.2.3 - Getting worse from here
-2026/03/17 12:00:00 INFO  : Platform: linux, amd64, go1.25.0
+2026/03/17 12:00:00 INFO  : Platform: linux, amd64, go1.27.5
 2026/03/17 12:00:00 INFO  : GitHub: https://github.com/by275/noidle
 2026/03/17 12:00:00 PRIOR : Use the worst priority by default.
 2026/03/17 12:00:00 MEM   : Reserving 2 GiB in the background until shutdown
